@@ -1,0 +1,9 @@
+# Runtime-generated data files (created automatically on first run)
+students.dat
+users.dat
+temp.dat
+
+# Compiled binary
+student_management
+*.exe
+*.o
